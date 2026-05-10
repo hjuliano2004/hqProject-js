@@ -8,4 +8,4 @@ let gif = {
 		largura: null
 }
 
-let json= [gif, gif, gif];
+let json= [gif, gif, gif];//sdfsdfdsfsdfdf
