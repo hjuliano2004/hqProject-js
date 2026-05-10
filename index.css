@@ -1,0 +1,230 @@
+body{
+	background-color: black;
+}
+
+/*
+#paginacao{
+	display: grid;
+	background-color: rgb(34, 34, 34);
+	grid-template-columns: 1fr 1fr 1fr;
+	margin:1%;
+	gap: 1%;
+}
+
+.capa{
+	border: 1px solid white;
+	border-radius: 8px;
+}
+
+.capa img{
+	width: 100%;
+}
+
+.capa figure{
+	margin: 0px;
+}
+*/
+
+
+#paginacao {
+  display: grid;
+  background-color: rgb(34, 34, 34);
+  grid-template-columns: 1fr 1fr 1fr;
+  margin: 1%;
+  gap: 1%;
+}
+
+.capa {
+  border: 1px solid white;
+  border-radius: 8px;
+  padding: 8px;
+  background-color: #222;
+  color: white;
+}
+
+.capa img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.capa figure {
+  margin: 0;
+}
+
+.capa h3 {
+  margin: 8px 0 4px;
+  font-size: 1.1rem;
+}
+
+.capa p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+#cadastroForm{
+    width: 50%;
+    font-size: x-large;
+    margin: 0 auto;
+}
+
+#cadastroForm form{
+  background-color: white;
+  text-align: right;
+  width: 70%;
+  padding:5%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  border-radius: 4px;
+}
+
+#cadastroForm input{
+  width: 50%;
+  border: 1px solid black;
+  font-size: large;
+}
+
+#cadastroForm button{
+  background-color: rgb(106, 0, 0);
+  color: white;
+  font-size: large;
+  border: 1px solid black;
+}
+
+#cadastroForm button:hover{
+  background-color: red;
+  font-size: x-large;
+  box-shadow: 3px 3px 3px black;
+
+}
+
+#novaObra {
+  background-color: rgb(128, 21, 21);
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 800px; /* limita largura para não ficar esticado demais */
+  border-radius: 8px; /* cantos arredondados */
+}
+
+#novaObra form {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* leve sombra */
+}
+
+#capa-preview {
+  text-align: center;
+  padding-bottom: 2rem;
+}
+
+#capa-preview h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+#capa-preview figure {
+  background-color: #f0f0f0;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: 2px dashed #aaa; /* estilo de “drop zone” */
+  height: 200px;
+  width: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+#capa-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+
+  #gera-quadro {
+  background-color: #fff;
+  margin-top: 2rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  border: 1px solid black;
+}
+
+#gera-quadro h1{
+  font-size: x-large;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: center;
+}
+
+.lista-selecao {
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  background-color: #f9f9f9;
+  gap: 1rem;
+  border-radius: 6px;
+}
+
+.lista-selecao img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+button {
+  background-color: rgb(128, 21, 21);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  margin-top: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: rgb(160, 30, 30);
+}
+
+.div-acao{
+  background-color: rgb(159, 159, 159);
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 3%;
+  align-items: center;
+}
+
+.div-acao button{
+  margin: 5%;
+}
+
+#teste{
+  background-color: white;
+  text-align: center;
+  font-size: larger;
+}
+
+#teste figure {
+
+  margin: 0 auto;
+  width: 50%;
+  
+}
+
+#teste img{
+  width: 100%;
+}
+
+#teste button{
+  float: right;
+  border: 2px solid black;
+}
+
